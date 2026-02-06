@@ -1,0 +1,199 @@
+/* Form Section */
+.form-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.form-container {
+    background: rgba(255, 255, 255, 0.98);
+    border-radius: 30px;
+    padding: 50px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    animation: slideIn 0.6s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-title {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 3rem;
+    color: var(--hot-pink);
+    text-align: center;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 0 var(--soft-pink);
+}
+
+.form-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+.welcome-message {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(135deg, rgba(255, 105, 180, 0.1), rgba(233, 30, 140, 0.1));
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border-left: 4px solid var(--barbie-pink);
+}
+
+.welcome-message p {
+    margin: 0;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.form-control {
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--barbie-pink);
+    box-shadow: 0 0 0 0.2rem rgba(255, 105, 180, 0.25);
+}
+
+.btn-register,
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, var(--barbie-pink), var(--hot-pink));
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.4);
+}
+
+.btn-register:hover,
+.btn-login:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(255, 105, 180, 0.6);
+}
+
+.form-check-label {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.form-check-input:checked {
+    background-color: var(--barbie-pink);
+    border-color: var(--barbie-pink);
+}
+
+.login-link,
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.login-link a,
+.register-link a {
+    color: var(--hot-pink);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.login-link a:hover,
+.register-link a:hover {
+    color: var(--barbie-pink);
+    text-decoration: underline;
+}
+
+.forgot-password {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.forgot-password a {
+    color: var(--hot-pink);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+/* Login page specific styles */
+.form-container.login-container {
+    max-width: 450px;
+}
+
+.form-container.login-container .form-title {
+    font-size: 3.5rem;
+}
+
+@media (max-width: 576px) {
+    .form-container {
+        padding: 30px 20px;
+    }
+
+    .form-title {
+        font-size: 2.5rem;
+    }
+
+    .form-container.login-container .form-title {
+        font-size: 2.8rem;
+    }
+}
+
+/* Footer Styles */
+.footer {
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: auto;
+    position: relative;
+    z-index: 10;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.footer-content p:first-child {
+    font-weight: 600;
+    color: var(--soft-pink);
+}
